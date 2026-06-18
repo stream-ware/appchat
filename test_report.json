@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "success_rate": 100.0,
+    "avg_response_time": 0.002
+  },
+  "by_app": {
+    "diagnostics": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "avg_time": 0.0021836666666666667
+    }
+  },
+  "results": [
+    {
+      "command": "diagnostyka",
+      "success": true,
+      "app_type": "diagnostics",
+      "action": "run",
+      "response_time": 0.004583,
+      "error": null
+    },
+    {
+      "command": "sprawd\u017a system",
+      "success": true,
+      "app_type": "diagnostics",
+      "action": "run",
+      "response_time": 0.001049,
+      "error": null
+    },
+    {
+      "command": "co dzia\u0142a",
+      "success": true,
+      "app_type": "diagnostics",
+      "action": "run",
+      "response_time": 0.000919,
+      "error": null
+    }
+  ]
+}
